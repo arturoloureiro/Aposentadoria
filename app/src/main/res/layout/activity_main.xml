@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="48dp"
+    tools:context=".MainActivity">
+
+    <Spinner
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:padding="8dp"
+        android:id="@+id/spinner"/>
+    
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:textColor="@color/dark_scarlate"
+        android:padding="8dp"
+        android:textSize="15sp"
+        android:hint="Digite a sua idade"
+        android:id="@+id/textIdade"
+        android:maxLength="3"
+        android:inputType="number"/>
+
+    <Button
+        android:id="@+id/buttonCalcular"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:backgroundTint="@color/scarlate"
+        android:fontFamily="@font/poppins_medium"
+        android:padding="10dp"
+        android:text="Calcular"
+        app:iconGravity="textStart"
+        app:icon="@drawable/nest_clock_farsight_analog_24px__1_"
+        app:iconPadding="8dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:id="@+id/textviewResultado"
+        android:gravity="center_horizontal"
+        android:fontFamily="@font/poppins_light"
+        android:textColor="@color/dark_scarlate"
+        android:paddingTop="12dp"
+        tools:text="Resultado"
+        android:layout_marginTop="10dp"
+        android:textSize="16sp"
+        />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:textColor="@color/dark_scarlate"
+        android:gravity="center_horizontal"
+        android:fontFamily="@font/poppins_light"
+        android:textSize="14sp"
+        android:text="Arthur Loureiro Lima" />
+
+</LinearLayout>
